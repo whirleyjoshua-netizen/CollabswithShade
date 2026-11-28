@@ -36,5 +36,6 @@ export const links = {
   codes: [
     { brand: "Ready, Set, Food!", code: "SHADE15", deal: "15% off your order", url: "https://readysetfood.com/SHADE15" },
     { brand: "RYZE", code: "SHADEMOMODU15", deal: "15% off your order", url: "https://get.aspr.app/SH2BN5" },
+    { brand: "Chilli Swim", code: "SHADE10", deal: "10% off your order", url: "https://chilliswim.com/?sca_ref=12804378.mgu495bjjXMASiR" },
   ] as DiscountCode[],
 };
