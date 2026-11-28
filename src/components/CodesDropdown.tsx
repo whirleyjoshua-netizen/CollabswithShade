@@ -19,7 +19,7 @@ export function CodesDropdown({ codes }: { codes: DiscountCode[] }) {
   }
 
   return (
-    <div className={`overflow-hidden rounded-[1.75rem] border border-gold/60 bg-white/85 shadow-[0_8px_20px_-12px_rgba(90,60,30,0.45)] transition ${open ? "bg-white" : "hover:bg-white"}`}>
+    <div className={`rounded-[1.75rem] border border-gold/60 bg-white/85 shadow-[0_8px_20px_-12px_rgba(90,60,30,0.45)] transition ${open ? "bg-white" : "hover:bg-white"}`}>
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -54,10 +54,17 @@ export function CodesDropdown({ codes }: { codes: DiscountCode[] }) {
               <button
                 type="button"
                 onClick={() => copy(c.code, key)}
-                className="shrink-0 rounded-full border border-dashed border-mocha px-3 py-1.5 font-mono text-xs font-semibold tracking-wider transition hover:bg-white"
+                className="group/code relative shrink-0 rounded-full border border-dashed border-mocha px-3 py-1.5 font-mono text-xs font-semibold tracking-wider transition hover:bg-white"
                 aria-label={`Copy code ${c.code}`}
               >
                 {copied === key ? "Copied!" : c.code}
+                {/* Hover/keyboard-focus tooltip. Tailwind's hover only fires on devices with a mouse, so phones never see it. */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute bottom-full left-1/2 mb-2 -translate-x-1/2 translate-y-1 whitespace-nowrap rounded-md bg-ink px-2 py-1 font-sans text-[11px] font-medium tracking-normal text-white opacity-0 shadow-md transition group-hover/code:translate-y-0 group-hover/code:opacity-100 group-focus-visible/code:translate-y-0 group-focus-visible/code:opacity-100 after:absolute after:top-full after:left-1/2 after:-translate-x-1/2 after:border-4 after:border-transparent after:border-t-ink after:content-['']"
+                >
+                  {copied === key ? "Copied!" : "Click to copy"}
+                </span>
               </button>
             </div>
           );
