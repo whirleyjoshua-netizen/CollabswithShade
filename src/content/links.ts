@@ -38,5 +38,6 @@ export const links = {
     { brand: "RYZE", code: "SHADEMOMODU15", deal: "15% off your order", url: "https://get.aspr.app/SH2BN5" },
     { brand: "Chilli Swim", code: "SHADE10", deal: "10% off your order", url: "https://chilliswim.com/?sca_ref=12804378.mgu495bjjXMASiR" },
     { brand: "Dino Bars", code: "SHADE20", deal: "20% off your order", url: "https://dinobars.com/products/variety-pack-try-them-all?ref=shade&utm_source=shademomodu&utm_medium=INSTAGRAM&utm_campaign=evergreen_base+program" },
+    { brand: "Dr. Greenlife Organics", code: "SHADEMOMODU", deal: "10% off your order", url: "https://drgreenlifeorganics.com/?ref=ziriivlr" },
   ] as DiscountCode[],
 };
