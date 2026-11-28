@@ -61,7 +61,7 @@ export function CodesDropdown({ codes }: { codes: DiscountCode[] }) {
                 {/* Hover/keyboard-focus tooltip. Tailwind's hover only fires on devices with a mouse, so phones never see it. */}
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute bottom-full left-1/2 mb-2 -translate-x-1/2 translate-y-1 whitespace-nowrap rounded-md bg-ink px-2 py-1 font-sans text-[11px] font-medium tracking-normal text-white opacity-0 shadow-md transition group-hover/code:translate-y-0 group-hover/code:opacity-100 group-focus-visible/code:translate-y-0 group-focus-visible/code:opacity-100 after:absolute after:top-full after:left-1/2 after:-translate-x-1/2 after:border-4 after:border-transparent after:border-t-ink after:content-['']"
+                  className="pointer-events-none absolute bottom-full left-1/2 mb-2 -translate-x-1/2 translate-y-1 whitespace-nowrap rounded-full bg-[#6f4f93] px-2.5 py-1 font-sans text-[11px] font-semibold tracking-wide text-white opacity-0 shadow-[0_6px_16px_-6px_rgba(111,79,147,0.6)] ring-1 ring-gold/60 transition group-hover/code:translate-y-0 group-hover/code:opacity-100 group-focus-visible/code:translate-y-0 group-focus-visible/code:opacity-100 after:absolute after:top-full after:left-1/2 after:-translate-x-1/2 after:border-4 after:border-transparent after:border-t-[#6f4f93] after:content-['']"
                 >
                   {copied === key ? "Copied!" : "Click to copy"}
                 </span>
