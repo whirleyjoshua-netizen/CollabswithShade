@@ -46,11 +46,11 @@ export const site = {
     poster: "/videos/tell-me-allergy-mom.jpg",
     url: "https://www.instagram.com/reel/DfqTpashb68/",
     stats: [
-      // Views, likes auto-updated Nov 18 2026 (scripts/update-reel-stats.py, every 2 days).
+      // Views, likes auto-updated Dec 15 2026 (scripts/update-reel-stats.py, every 2 days).
       // The rest are from Shadé's Reel Insights, Nov 18 2026; update by hand from a new screenshot.
       { value: "1M", label: "Views" },
       { value: "534K", label: "Viewers" },
-      { value: "67.4K", label: "Likes" },
+      { value: "84.8K", label: "Likes" },
       { value: "1K", label: "Reposts" },
       { value: "918", label: "Shares" },
       { value: "758", label: "Saves" },
