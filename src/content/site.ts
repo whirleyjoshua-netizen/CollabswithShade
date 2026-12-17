@@ -48,13 +48,13 @@ export const site = {
     url: "https://www.instagram.com/reel/DfqTpashb68/",
     stats: [
       // Views, likes auto-updated Dec 15 2026 (scripts/update-reel-stats.py, every 2 days).
-      // The rest are from Shadé's Reel Insights, Nov 18 2026; update by hand from a new screenshot.
-      { value: "1M", label: "Views" },
-      { value: "534K", label: "Viewers" },
-      { value: "84.8K", label: "Likes" },
-      { value: "1K", label: "Reposts" },
-      { value: "918", label: "Shares" },
-      { value: "758", label: "Saves" },
+      // All six set from Shadé's Reel Insights, Dec 17 2026; update by hand from a new screenshot.
+      { value: "1.3M", label: "Views" },
+      { value: "649K", label: "Viewers" },
+      { value: "84.2K", label: "Likes" },
+      { value: "1.2K", label: "Reposts" },
+      { value: "1K", label: "Shares" },
+      { value: "1K", label: "Saves" },
     ],
   },
 
