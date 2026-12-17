@@ -30,6 +30,7 @@ export const site = {
     { name: "Chilli Swim", url: "https://www.instagram.com/chilliswimwear/", logo: "/images/brands/chilli-swim.jpg" },
     { name: "TYMO Beauty", url: "https://www.instagram.com/tymo_fashiontech/", logo: "/images/brands/tymo.jpg" },
     { name: "Forever Little", url: "https://www.instagram.com/foreverlittledotcom/", logo: "/images/brands/forever-little.jpg" },
+    { name: "Ready, Set, Food!", url: "https://www.instagram.com/readysetfood/", logo: "/images/brands/ready-set-food.jpg" },
   ],
 
   // The premier video, shown large with its stats (public counts from Instagram, Nov 17 2026).
