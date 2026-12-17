@@ -74,7 +74,6 @@ export const site = {
   creativeVideos: [
     { title: "Costco snack haul: eczema & allergy mom edition", category: "Food allergy life", views: "", url: "https://www.instagram.com/reel/DfthFttJxie/", src: "/videos/costco-allergy-snacks.mp4", poster: "/videos/costco-allergy-snacks.jpg" },
     { title: "The most used item in our house", category: "Briotech", views: "", url: "https://www.instagram.com/reel/DfihzbCpJTr/", src: "/videos/briotech-most-used.mp4", poster: "/videos/briotech-most-used.jpg" },
-    { title: "Eczema mama in the summertime", category: "Eczema journey", views: "30.4K", url: "https://www.instagram.com/reel/DWCC4NPicqe/", src: "/videos/eczema-summer.mp4", poster: "/videos/eczema-summer.jpg" },
     { title: "Allergy-friendly staples on a budget", category: "Food allergy life", views: "", url: "https://www.instagram.com/reel/DfoEsSNpEG0/", src: "/videos/sams-club-allergy-staples.mp4", poster: "/videos/sams-club-allergy-staples.jpg" },
     { title: "I'm picky about Evie's jammies", category: "Little Buddha", views: "", url: "https://www.instagram.com/reel/Df_DOLUhbK5/", src: "/videos/little-buddha-jammies.mp4", poster: "/videos/little-buddha-jammies.jpg" },
   ],
