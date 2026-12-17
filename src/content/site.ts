@@ -62,12 +62,12 @@ export const site = {
   // Entries with an empty src show a placeholder card linking to the post.
   // Cards always show "Watch on Instagram"; views are kept here for reference only.
   brandVideos: [
+    { title: "What I’m doing differently with baby #4", category: "Ready. Set. Food!", views: "", url: "https://www.instagram.com/reel/Dg0Qh8bBjZS/", src: "/videos/ready-set-food-early-allergens.mp4", poster: "/videos/ready-set-food-early-allergens.jpg" },
     { title: "Can I really straighten my hair with water?!", category: "TYMO Beauty", views: "1.5K", url: "https://www.instagram.com/reel/DgQZ3Y7hzU0/", src: "/videos/tymo-straighten-with-water.mp4", poster: "/videos/tymo-straighten-with-water.jpg" },
     { title: "Natural hair girlies, come here!", category: "TYMO Beauty", views: "", url: "https://www.instagram.com/reel/DhBM0TyhiOS/", src: "/videos/tymo-flaight-holo.mp4", poster: "/videos/tymo-flaight-holo.jpg" },
     { title: "Little wins with sensitive skin", category: "Ocean Olive", views: "25.9K", url: "https://www.instagram.com/reel/DWotw6DgEYc/", src: "/videos/ocean-olive-little-wins.mp4", poster: "/videos/ocean-olive-little-wins.jpg" },
     { title: "The perfect eczema-friendly swimsuit doesn’t exist… or does it?", category: "Chilli Swim", views: "4.5K", url: "https://www.instagram.com/reel/Da04fFBhvM_/", src: "/videos/chilli-swim-eczema-swimsuit.mp4", poster: "/videos/chilli-swim-eczema-swimsuit.jpg" },
     { title: "Finally added Dad to the vitamin rotation", category: "First Day", views: "", url: "https://www.instagram.com/reel/DfQHvdiSoDh/", src: "/videos/first-day-dad-vitamins.mp4", poster: "/videos/first-day-dad-vitamins.jpg" },
-    { title: "What I’m doing differently with baby #4", category: "Ready. Set. Food!", views: "", url: "https://www.instagram.com/reel/Dg0Qh8bBjZS/", src: "/videos/ready-set-food-early-allergens.mp4", poster: "/videos/ready-set-food-early-allergens.jpg" },
   ],
 
   // "No brief, just creativity": her own videos, no brand behind them.
